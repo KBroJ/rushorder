@@ -1,0 +1,10 @@
+rootProject.name = 'rushorder'
+
+include 'rushorder-common'
+include 'rushorder-gateway'
+include 'rushorder-user'
+include 'rushorder-product'
+include 'rushorder-queue'
+include 'rushorder-order'
+include 'rushorder-payment'
+include 'rushorder-notification'

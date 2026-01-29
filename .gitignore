@@ -1,0 +1,56 @@
+# === IDE ===
+.idea/
+*.iml
+*.iws
+.vscode/
+*.swp
+*.swo
+*~
+
+# === Java / Gradle ===
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# === Spring Boot ===
+application-local.properties
+application-local.yml
+
+# === Environment / Secrets ===
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Docker ===
+docker/data/
+
+# === Node / React ===
+rushorder-frontend/node_modules/
+rushorder-frontend/.pnp
+rushorder-frontend/.pnp.js
+rushorder-frontend/coverage/
+rushorder-frontend/build/
+
+# === Logs ===
+*.log
+logs/
+
+# === Test ===
+*.exec
+
+# === AI Session (로컬 전용) ===
+CLAUDE.md
